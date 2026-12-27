@@ -4,7 +4,7 @@ Turn a spare Android phone into a web host that updates itself: publish a GitHub
 
 > In development. There is no app to download yet.
 
-🌐 **Site:** [lazydroidhost.github.io/lazy-droid-hosting](https://lazydroidhost.github.io/lazy-droid-hosting/)
+🌐 **Site:** [lazydroidhost.lazyway.io](https://lazydroidhost.lazyway.io/)
 
 ## Projects
 
