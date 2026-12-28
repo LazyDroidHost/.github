@@ -2,7 +2,7 @@
 
 Turn a spare Android phone into a web host that updates itself: publish a GitHub release, and the phone installs it and serves it through Cloudflare Tunnel.
 
-> In development. There is no app to download yet.
+> In development. There are early [test builds](https://github.com/LazyDroidHost/lazy-droid-hosting/releases).
 
 🌐 **Site:** [lazydroidhost.lazyway.io](https://lazydroidhost.lazyway.io/)
 
@@ -11,7 +11,8 @@ Turn a spare Android phone into a web host that updates itself: publish a GitHub
 | Project | What it does |
 | --- | --- |
 | [lazy-droid-hosting](https://github.com/LazyDroidHost/lazy-droid-hosting) | Start here: the Android app, its roadmap and design, and the website. |
-| [lazy-droid-hosting-demo](https://github.com/LazyDroidHost/lazy-droid-hosting-demo) | LazyDroidHostDemo, an Astro site that attaches itself to each release as `site.zip`. A starting point for your own site. |
+| [demo-static-generic](https://github.com/LazyDroidHost/demo-static-generic) | LazyDroidHostDemo, an Astro site that attaches itself to each release as `site.zip`. A starting point for your own site. |
+| [demo-webapp-generic](https://github.com/LazyDroidHost/demo-webapp-generic) | A small Go web app with a database that builds, packs and signs itself for each release. A starting point for your own web app. |
 
 ---
 
