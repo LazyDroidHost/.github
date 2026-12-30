@@ -1,16 +1,14 @@
 # LazyDroidHost
 
-Turn a spare Android phone into a web host that updates itself: publish a GitHub release, and the phone installs it and serves it through Cloudflare Tunnel.
+**Your website, from the phone in your drawer.** Publish a GitHub release, and an old Android phone installs it and serves it through a Cloudflare Tunnel. Private repositories and other git servers work too.
 
-> In development. There are early [test builds](https://github.com/LazyDroidHost/lazy-droid-host/releases).
-
-🌐 **Site:** [lazydroidhost.lazyway.io](https://lazydroidhost.lazyway.io/)
+🌐 [Website](https://lazydroidhost.lazyway.io/) · 📖 [Setup guide](https://github.com/LazyDroidHost/lazy-droid-host/blob/main/docs/GETTING-STARTED.md) · 📦 [Download](https://github.com/LazyDroidHost/lazy-droid-host/releases/latest) · 🧩 [Bring your own website or web app](https://github.com/LazyDroidHost/lazy-droid-host/blob/main/docs/BRING-YOUR-OWN.md)
 
 ## Projects
 
 | Project | What it does |
 | --- | --- |
-| [lazy-droid-host](https://github.com/LazyDroidHost/lazy-droid-host) | Start here: the Android app, its roadmap and design, and the website. |
+| [lazy-droid-host](https://github.com/LazyDroidHost/lazy-droid-host) | Start here: the Android app, all guides, and the website. |
 | [ldh-cli](https://github.com/LazyDroidHost/ldh-cli) | Manage the phone from the command line, and pack and sign web apps for it. |
 | [ldh-companion](https://github.com/LazyDroidHost/ldh-companion) | LDH Companion, an Android app to manage your phones from another phone or tablet. |
 | [demo-static-generic](https://github.com/LazyDroidHost/demo-static-generic) | LazyDroidHostDemo, an Astro site that attaches itself to each release as `site.zip`. A starting point for your own site. |
