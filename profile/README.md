@@ -13,6 +13,7 @@
 | [ldh-companion](https://github.com/LazyDroidHost/ldh-companion) | LDH Companion, an Android app to manage your phones from another phone or tablet. |
 | [demo-static-generic](https://github.com/LazyDroidHost/demo-static-generic) | LazyDroidHostDemo, an Astro site that attaches itself to each release as `site.zip`. A starting point for your own site. |
 | [demo-webapp-generic](https://github.com/LazyDroidHost/demo-webapp-generic) | A small Go web app with a database that builds, packs and signs itself for each release. A starting point for your own web app. |
+| [lazy-fair](https://github.com/LazyDroidHost/lazy-fair) | LazyFair, a funfair of eight party games, and a demo of a full web app in Go: live play over WebSockets, rooms that are saved on the phone, and settings. |
 
 ---
 
